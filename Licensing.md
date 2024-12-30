@@ -25,4 +25,4 @@ Redistributed versions of the SignalWire Docs will need to bring their own solut
 
 ### Additional considerations
 
-- **Redirects**: Redirects are configured in the nginx [redirects.map](provisioning/nginx/redirects.map) file. When adding content to your fork, avoid using existing slugs to prevent conflicts.
+- **Redirects**: Redirects are configured in the nginx [redirects.map](https://github.com/signalwire/docs/blob/main/provisioning/nginx/redirects.map) file. When adding content to your fork, avoid using existing slugs to prevent conflicts.
