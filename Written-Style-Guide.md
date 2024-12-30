@@ -1,4 +1,4 @@
-This document defines the style guide for the documentation in the `signalwire-docs`, `freeswitch-docs`, and `api-docs` repositories.
+This document defines the style guide for the documentation in the `docs` and `freeswitch-docs` repositories.
 
 > [!IMPORTANT]
 > The guidelines set out below reflect style decisions made based on the unique aspects of SignalWire's products and documentations.
@@ -222,7 +222,7 @@ Behind the scenes, Docusaurus converts these front matter items into OpenGraph <
 
 > [!CAUTION]
 > Avoid changing slugs for existing articles whenever possible.
-> When slugs *unavoidably must* be changed, follow the procedures in the [Slugs Best Practices](https://github.com/signalwire/signalwire-docs/wiki/Slugs:-Best-practices) guide.
+> When slugs *unavoidably must* be changed, follow the procedures in the [Slugs Best Practices](https://github.com/signalwire/docs/wiki/Slugs:-Best-practices) guide.
 > **Changing slugs without completing those steps will break links to the site and may result in long-term search engine deprioritization.**
 
 Docusaurus generates URLs automatically based on the document path, per [its documentation](https://docusaurus.io/docs/create-doc#doc-urls). Should you wish to set a slug manually, use the `slug` front matter item demonstrated in the example above.
