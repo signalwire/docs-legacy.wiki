@@ -376,6 +376,17 @@ module.exports = [
 
 ---
 
+## Environment Variables
+
+The root of the repository contains a `.env.example` file. It should be renamed to `.env` and edited in case you need to configure
+TypeSense or Google Analytics.
+
+1. Set `GTAG` to your Google Analytics tag if you'd like to enable Google Analytics for the documentation.
+
+2. Fill in the TypeSense variables if you have a self-hosted TypeSense server to enable search.
+
+---
+
 ## Configuration Flow
 
 The documentation platform uses a hierarchical configuration system where:
