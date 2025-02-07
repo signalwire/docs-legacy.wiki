@@ -246,8 +246,6 @@ subsequent headers are deeper than that (`## Like an H2`, or `### an H3`, ...).
 
 In general, the title should be specified as a markdown H1 header, not as a metadata field.
 
-Avoid using links in headers, since they will highlight in the Table of Contents.
-
 ```markdown
 ---
 title: Title
@@ -283,6 +281,10 @@ slug: /guides/video/sharing-the-screen
 #### No Content Before H1 Title
 
 Note also that **any content above the H1 header** will prevent the document from appearing in the [Guides Showcase](https://developer.signalwire.com/guides/). An H1 header should therefore always immediately follow the front matter in a given document.
+
+#### No links in headers
+
+Avoid using links in headers, since they will highlight in the Table of Contents.
 
 ### Admonitions
 
