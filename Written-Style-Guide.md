@@ -246,6 +246,8 @@ subsequent headers are deeper than that (`## Like an H2`, or `### an H3`, ...).
 
 In general, the title should be specified as a markdown H1 header, not as a metadata field.
 
+Avoid using links in headers, since they will highlight in the Table of Contents.
+
 ```markdown
 ---
 title: Title
