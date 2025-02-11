@@ -12,9 +12,6 @@ If a build is failing in the preview (Netlify) or production (Github) deployment
 
 Build the docs from the `Dockerfile` included in the repository using the following commands.
 
-> [!tip]
-> The following commands allocate **6gb** (6114mb) of memory to Node for the `docker run` operation, which starts the local version of the site application. Ensure you have sufficient available memory before proceeding.
-
 Run the following commands sequentially:
 
 ```bash
@@ -48,4 +45,5 @@ COPY --from=builder /app/build/ /usr/share/nginx/html
 EXPOSE 80
 ```
 
-This allocates 4gb of memory to Node within the container.
+> [!tip]
+> This allocates **4gb** (4096mb) of memory to Node. Ensure you have sufficient available memory before proceeding.
