@@ -1,4 +1,4 @@
-## Troubleshooting preview and production build issues
+## Troubleshoot preview and production build issues
 
 Sometimes, it makes sense to build and run the Docker image locally for troubleshooting purposes.
 If a build is failing in the preview (Netlify) or production (Github) deployment, but the issue can't be replicated in a local Docusaurus build, follow these steps:
@@ -9,6 +9,15 @@ If a build is failing in the preview (Netlify) or production (Github) deployment
 2. **Build and run the Docker image locally**: see below
 
 ## Build and run Docker image locally on a Unix (Mac/Linux) system
+
+You'll need Docker to do this. There are two recommended installation methods:
+
+- Install the GUI application (Docker Desktop) and open the application.
+  - Users unfamiliar with Homebrew and the CLI should select this option
+- Install Docker via Homebrew with `brew install docker`
+  - This installs the CLI version of Docker, which does not come with a VM.
+  - Install the Colima VM with `brew install colima`
+  - Start the VM with `colima start`
 
 Build the docs from the `Dockerfile` included in the repository using the following commands.
 
