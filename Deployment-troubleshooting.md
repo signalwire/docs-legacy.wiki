@@ -10,6 +10,8 @@ If a build is failing in the preview (Netlify) or production (Github) deployment
 
 ## Build and run Docker image locally on a Unix (Mac/Linux) system
 
+### Install Docker
+
 You'll need Docker to do this. There are two recommended installation methods:
 
 - Install the GUI application (Docker Desktop) and open the application.
@@ -18,6 +20,8 @@ You'll need Docker to do this. There are two recommended installation methods:
   - This installs the CLI version of Docker, which does not come with a VM.
   - Install the Colima VM with `brew install colima`
   - Start the VM with `colima start`
+
+### Build
 
 Build the docs from the `Dockerfile` included in the repository using the following commands.
 
@@ -34,6 +38,8 @@ Or run the this equivalent, single command:
 ```
 docker build -t swdocs . && docker run -d -p 80:80 --name swdocs_run swdocs && open http://localhost
 ```
+
+### Allocate more memory (optional)
 
 If the build fails due to insufficient memory, temporarily modify the Dockerfile at the root of the directory to add the following line:
 
@@ -60,4 +66,4 @@ EXPOSE 80
 ```
 
 > [!tip]
-> This allocates **4gb** (4096mb) of memory to Node. Ensure you have sufficient available memory before proceeding.
+> This allocates **4gb** (4096mb) of memory to Node. Ensure you have sufficient available system memory before proceeding.
