@@ -37,12 +37,17 @@ docker build -t swdocs . && docker run -d -p 80:80 --name swdocs_run swdocs && o
 
 If the build fails due to insufficient memory, temporarily modify the Dockerfile at the root of the directory to add the following line:
 
+`ENV NODE_OPTIONS="--max-old-space-size=4096"`
+
+Seen in context here:
+
 ```diff
 FROM node:20 AS builder
 WORKDIR /app
 COPY . /app
 
-ENV NODE_OPTIONS="--max-old-space-size=4096"
+-
++ ENV NODE_OPTIONS="--max-old-space-size=4096"
 
 RUN npm run install-ci && npm run build
 
