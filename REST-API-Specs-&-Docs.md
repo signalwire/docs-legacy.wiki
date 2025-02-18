@@ -15,7 +15,7 @@ This guide details the process of creating OpenAPI spec files using TypeSpec and
 
 If the specs have been updated and all you need is to generate new docs using the OpenAPI plugin, run this command:
 
-`npm run gen-api-docs`
+`npm run clean-and-gen-api-docs`
 
 ## Quick Start with TypeSpec
 
