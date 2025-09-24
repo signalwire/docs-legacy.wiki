@@ -291,23 +291,24 @@ For example:
 
 ```
 <!-- Don't do this! ❌ -->
+
 ## 1.1
 
-*content*
+...
 
 ## 1.2
 
-*content*
+...
 
 <!-- Or this! ❌ -->
 
 ### Step 1
 
-*content*
+...
 
 ### Step 2
 
-*content*
+...
 ```
 
 #### No content before H1 title
