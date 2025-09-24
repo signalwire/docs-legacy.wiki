@@ -94,7 +94,27 @@ For prose content, this is preferable to a strict column limit for several reaso
  - Diffs are cleaner.
 ```
 
----
+## Markdown
+
+### Horizontal rules
+
+Create a horizontal rule with `---` or `***`.
+
+Use horizontal rules sparingly to divide **meaningfully distinct** sections of a doc, probably not more than 1 or 2 per doc.
+Only use horizontal rules when the separation provided by same-level headers does not sufficiently differentiate different content sections.
+Don’t use horizontal rules at the start of a doc.
+
+### Block quotes
+
+Place a `>` symbol before a line to create a block quote.
+
+Use block quotes sparingly to represent quoted text.
+For example:
+
+- Quoting text from another documentation site
+- Quoting text from a conversation with a LLM
+
+Don’t use block quotes instead of admonitions.
 
 ## 🦕 Docusaurus
 
