@@ -264,41 +264,53 @@ Note that slugs work differently in the `src/pages/page` directory. This is beca
 Make sure you use one and only one H1 header (`# Like This`), and that all
 subsequent headers are deeper than that (`## Like an H2`, or `### an H3`, ...).
 
-In general, the title should be specified as a markdown H1 header, not as a metadata field.
+#### Steps
 
-```markdown
----
-title: Title
-slug: /guides/video/sharing-the-screen
----
+For numbered steps, wrap normal markdown headers in the <Steps> component. The Steps component supports any level header, but for consistency, use H3 and do not mix header levels.
 
-<!-- ^^^ DON'T do this -->
+For example:
 
-# Section 1
+```
+<!-- Do this! ✅ -->
+
+<Steps>
+
+### Add a Resource
+
 ...
 
-# Section 2
+### Assign a phone number
+
 ...
+
+</Steps>
+
 ```
 
-```markdown
----
-slug: /guides/video/sharing-the-screen
----
+**Do not** manually number steps, like so:
 
-<!-- ^^^ DO this -->
+```
+<!-- Don't do this! ❌ -->
+## 1.1
 
-# Title
-...
+*content*
 
-## Section 1
-...
+## 1.2
 
-## Section 2
-...
+*content*
+
+<!-- Or this! ❌ -->
+
+### Step 1
+
+*content*
+
+### Step 2
+
+*content*
 ```
 
-#### No Content Before H1 Title
+#### No content before H1 title
 
 Note also that **any content above the H1 header** will prevent the document from appearing in the [Guides Showcase](https://developer.signalwire.com/guides/). An H1 header should therefore always immediately follow the front matter in a given document.
 
