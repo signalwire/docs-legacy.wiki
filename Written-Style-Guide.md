@@ -196,8 +196,8 @@ Check out our [developer guide][1] for more information, and our [blog][2] to ke
 
 ...
 
-[1]: https://first.link.to/content
-[2]: https://second.link.to/content
+[1]: https://first.link.to/content "Alt text description"
+[2]: https://second.link.to/content "Alt text description"
 ```
 
 #### Linking to the Dashboard
