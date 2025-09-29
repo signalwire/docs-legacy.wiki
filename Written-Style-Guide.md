@@ -96,6 +96,14 @@ For prose content, this is preferable to a strict column limit for several reaso
  - Diffs are cleaner.
 ```
 
+### Tables
+
+Follow this order for items in parameter tables:
+
+1. Required items
+2. Optional items, sorted **alphabetically**
+3. Deprecated items
+
 ### Horizontal rules
 
 Create a horizontal rule with `---` or `***`.
