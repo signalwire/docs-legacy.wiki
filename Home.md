@@ -2,11 +2,11 @@
 
 Welcome! This is the wiki for the SignalWire Docs repository.
 
-* [SignalWire Docs](https://developer.signalwire.com)
-* [SignalWire HQ](https://signalwire.com)
-* [Support](https://support.signalwire.com/hc/en-us)
-* [Slack Community](https://signalwire-community.slack.com/)
-* [Communities](https://signalwire.com/communities)
+### Quick links
+
+| | | | |
+| -- | -- | -- | -- |
+| [SignalWire Docs](https://developer.signalwire.com) | [SignalWire HQ](https://signalwire.com) |  [Support](https://support.signalwire.com/hc/en-us) | [Communities](https://signalwire.com/communities) |
 
 ## 🤝 Contribute
 
