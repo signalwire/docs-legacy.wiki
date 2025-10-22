@@ -1,6 +1,6 @@
 ## ☎️ About
 
-Welcome! This wiki hosts the documentation for the SignalWire Docs repository.
+Welcome! This is the wiki for the SignalWire Docs repository.
 
 * [SignalWire Docs](https://developer.signalwire.com)
 * [SignalWire HQ](https://signalwire.com)
@@ -43,4 +43,9 @@ Refer here for stylistic standards and best practices for writing docs, includin
 
 #### 🌐 Edit this Wiki
 
-SignalWire staff who are Contributors to the repository can edit the Wiki directly. If you change a page title, its slug will change, and links from this Home page will need to be updated as well. Suggest changes to the Wiki by [filing an issue](https://github.com/signalwire/docs/issues/new/choose).
+SignalWire staff who are Contributors to the repository can edit the Wiki directly. 
+
+> [!IMPORTANT]
+> If you change a page title, its slug will change. Links from this Home page and other locations (such as Pull Request templates) will need to be updated as well. 
+
+Suggest changes to the Wiki by [filing an issue](https://github.com/signalwire/docs/issues/new/choose).
