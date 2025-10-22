@@ -24,13 +24,7 @@ your contributions will improve the experience for everyone in the SignalWire co
 > Contributions to the API docs require additional workflows.
 > Refer to the [API docs guide](https://github.com/signalwire/docs/wiki/REST-API-Specs-&-Docs) for in-depth instructions.
 
-## 💡 Learn
-
-#### 📝 [Pull Requests and Build Previews](https://github.com/signalwire/docs/wiki/Contributing-to-the-signalwire%E2%80%90docs-repository)
-
-Quick start reference for editing and adding to the main `docs` repository using GitHub Pull Requests (PRs).
-
-#### 🎨 [Written Style Guide](https://github.com/signalwire/docs/wiki/Written-Style-Guide)
+## 🎨 [Written Style Guide](https://github.com/signalwire/docs/wiki/Written-Style-Guide)
 
 Refer here for stylistic standards and best practices for writing docs, including:
 
@@ -41,7 +35,7 @@ Refer here for stylistic standards and best practices for writing docs, includin
   - Syntax
   - Automated Formatting
 
-#### 🌐 Edit this Wiki
+## 🌐 Edit this Wiki
 
 SignalWire staff who are Contributors to the repository can edit the Wiki directly. 
 
