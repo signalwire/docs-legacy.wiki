@@ -15,7 +15,7 @@ Whether you're fixing a typo, making an issue for missing information, or submit
 your contributions will improve the experience for everyone in the SignalWire community.
 
 1. Read [CONTRIBUTING.md](https://github.com/signalwire/docs/blob/main/CONTRIBUTING.md), our [Code of Conduct](https://github.com/signalwire/docs/blob/main/CODE_OF_CONDUCT.md), and the [SignalWire Privacy Policy](https://signalwire.com/policies?doc=privacy).
-2. Review our [Guide to Pull Requests and Issues](./Guide-to-Pull-Requests-and-Issues), [Style Guide](./Written-Style-Guide), and [Pull Request and deploy preview process](./Guidelines-to-Pull-Request-and-Issues).
+2. Review our [Guide to Pull Requests and Issues](./Guide-to-Pull-Requests-and-Issues) and [Style Guide](./Written-Style-Guide).
 3. [Fork the repository](https://docs.github.com/en/get-started/quickstart/fork-a-repo).
 4. Follow the [Usage](#usage) instructions to set up the local development environment.
 5. Make your changes and [submit a pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
