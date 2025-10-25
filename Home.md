@@ -2,12 +2,6 @@
 
 Welcome! This is the wiki for the SignalWire Docs repository.
 
-### Quick links
-
-| | | | |
-| -- | -- | -- | -- |
-| [SignalWire Docs](https://developer.signalwire.com) | [SignalWire HQ](https://signalwire.com) |  [Support](https://support.signalwire.com/hc/en-us) | [Communities](https://signalwire.com/communities) |
-
 ## 🤝 Contribute
 
 SignalWire welcomes contributions to the documentation.
